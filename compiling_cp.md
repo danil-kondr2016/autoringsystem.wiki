@@ -29,7 +29,7 @@
 `> set path=C:\Qt\Tools\$toolchain$\bin;%path%`, где `$toolchain$` - набор
 инструментов, который используется при компиляции программ с использованием Qt.
 
-`> qmake -makefile`
+`> qmake -makefile -config release`
 
 `> mingw32-make`
 
@@ -43,6 +43,6 @@
 Если дистрибутив Qt версии выше 5 установлен в систему, то эту команду вводить
 не нужно.
 
-`$ qmake -makefile`
+`$ qmake -makefile -config release`
 
 `$ make`
