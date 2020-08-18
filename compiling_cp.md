@@ -40,12 +40,14 @@
 
 Находясь в директории проекта, введите в командной строке:
 
-`> set path=C:\Qt\$version$\$buildtc$\bin;%path%`, где `$version$` - версия Qt,
-`$buildtc$` - набор инструментов, которым был скомпилирован дистрибутив Qt
+`> set path=C:\path\to\Qt\$version$\$buildtc$\bin;%path%`, где
+`path\to\Qt` - путь до дистрибутива Qt, `$version$` - версия Qt, 
+`$buildtc$` - набор инструментов, которым был cкомпилирован дистрибутив Qt 
 соответствующей версии.
 
-`> set path=C:\Qt\Tools\$toolchain$\bin;%path%`, где `$toolchain$` - набор
-инструментов, который используется при компиляции программ с использованием Qt.
+`> set path=C:\path\to\Qt\Tools\$toolchain$\bin;%path%`, где 
+`path\to\Qt` - путь до дистрибутива Qt, `$toolchain$` - набор инструментов, 
+который используется при компиляции программ с использованием Qt.
 
 `> qmake -makefile -config release`
 
